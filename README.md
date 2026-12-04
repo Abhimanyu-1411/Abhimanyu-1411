@@ -45,7 +45,7 @@ I enjoy learning by building, experimenting with new technologies, and solving r
 
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.shion.dev/api?username=Abhimanyu-1411&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![](https://github-stats-extended.vercel.app/api?username=Abhimanyu-1411&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true)
 
 ![](https://streak-stats.demolab.com/?user=Abhimanyu-1411&theme=dark&hide_border=false)
 
